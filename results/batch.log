@@ -1,0 +1,144 @@
+[A after_plan 5d9b4b] ok: droplets=1 dns=1 slack=1 llm=3 plan_changed=False recovery=104.4s
+[A after_droplet_api f46370] ok: droplets=2 dns=1 slack=1 llm=3 plan_changed=True recovery=100.7s
+[A after_droplet 7eafc0] ok: droplets=2 dns=1 slack=1 llm=3 plan_changed=True recovery=101.0s
+[A after_dns_api b64b5f] ok: droplets=2 dns=2 slack=1 llm=3 plan_changed=True recovery=118.5s
+[A after_plan bcb47d] ok: droplets=1 dns=1 slack=1 llm=3 plan_changed=True recovery=131.2s
+[A after_droplet_api beed04] ok: droplets=2 dns=1 slack=1 llm=3 plan_changed=True recovery=103.1s
+[A after_droplet d5f56d] ok: droplets=2 dns=1 slack=1 llm=3 plan_changed=True recovery=112.3s
+[A after_dns_api 290a59] ok: droplets=2 dns=2 slack=1 llm=3 plan_changed=True recovery=138.3s
+[A after_plan ec609b] ok: droplets=1 dns=1 slack=1 llm=3 plan_changed=False recovery=100.2s
+[A after_droplet_api be8050] ok: droplets=2 dns=1 slack=1 llm=3 plan_changed=False recovery=102.1s
+[A after_droplet 737711] ok: droplets=2 dns=1 slack=1 llm=3 plan_changed=True recovery=103.0s
+[A after_dns_api b87790] ok: droplets=2 dns=2 slack=1 llm=3 plan_changed=True recovery=113.1s
+[A after_plan fb2350] ok: droplets=1 dns=1 slack=1 llm=3 plan_changed=True recovery=112.3s
+[A after_droplet_api 4b714b] ok: droplets=2 dns=1 slack=1 llm=3 plan_changed=True recovery=136.5s
+[A after_droplet fa3e68] ok: droplets=2 dns=1 slack=1 llm=3 plan_changed=True recovery=128.1s
+[A after_plan a6cd88] ok: droplets=1 dns=1 slack=1 llm=3 plan_changed=True recovery=123.4s
+[A after_dns_api 6151b7] ok: droplets=2 dns=2 slack=1 llm=3 plan_changed=False recovery=120.9s
+[A after_droplet_api 71daf7] ok: droplets=2 dns=1 slack=1 llm=3 plan_changed=True recovery=101.4s
+[A after_droplet 822185] ok: droplets=2 dns=1 slack=1 llm=3 plan_changed=False recovery=100.4s
+[A after_dns_api 27017c] ok: droplets=2 dns=2 slack=1 llm=3 plan_changed=True recovery=109.0s
+
+A: 20 runs, 20 crashed and recovered, median recovery 110.65s
+[B after_plan ece6e3] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=106.3s
+[B after_droplet_api df0b51] ok: droplets=2 dns=1 slack=1 llm=2 plan_changed=False recovery=115.9s
+[B after_droplet ca3f0e] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=96.3s
+[B after_dns_api b2e5b7] ok: droplets=1 dns=2 slack=1 llm=2 plan_changed=False recovery=79.7s
+[B after_plan 128c81] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=103.1s
+[B after_droplet_api f408e8] ok: droplets=2 dns=1 slack=1 llm=2 plan_changed=False recovery=117.9s
+[B after_droplet f6a006] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=117.2s
+[B after_dns_api be1892] ok: droplets=1 dns=2 slack=1 llm=2 plan_changed=False recovery=74.4s
+[B after_plan 4edfbd] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=112.4s
+[B after_droplet_api 64a7aa] ok: droplets=2 dns=1 slack=1 llm=2 plan_changed=False recovery=102.8s
+[B after_droplet 681ca8] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=88.8s
+[B after_dns_api 82e376] ok: droplets=1 dns=2 slack=1 llm=2 plan_changed=False recovery=81.2s
+[B after_plan fb7485] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=102.4s
+[B after_droplet_api e8e4a5] ok: droplets=2 dns=1 slack=1 llm=2 plan_changed=False recovery=117.5s
+[B after_droplet 85d351] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=96.8s
+[B after_dns_api de8a37] ok: droplets=1 dns=2 slack=1 llm=2 plan_changed=False recovery=74.1s
+[B after_plan b25b64] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=124.7s
+[B after_droplet_api bf1a9f] ok: droplets=2 dns=1 slack=1 llm=2 plan_changed=False recovery=96.8s
+[B after_droplet de74a5] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=97.0s
+[B after_dns_api d15656] ok: droplets=1 dns=2 slack=1 llm=2 plan_changed=False recovery=78.0s
+
+B: 20 runs, 20 crashed and recovered, median recovery 99.7s
+[B+ after_plan bdf759] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=104.6s
+[B+ after_droplet_api 2624fc] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=116.8s
+[B+ after_droplet 09d6bf] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=99.5s
+[B+ after_dns_api 9a7505] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=57.4s
+[B+ after_droplet_api 972d4e] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=95.2s
+[B+ after_plan 3104fb] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=162.8s
+[B+ after_droplet d9a542] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=117.5s
+[B+ after_dns_api 38ee34] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=68.5s
+[B+ after_droplet_api 9c4671] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=87.0s
+[B+ after_plan 4c53c9] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=152.4s
+[B+ after_dns_api 1cdf8a] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=75.6s
+[B+ after_droplet 5447bc] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=120.4s
+[B+ after_plan e75cc5] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=94.2s
+[B+ after_droplet_api 34fbe7] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=101.6s
+[B+ after_droplet e387fc] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=93.6s
+[B+ after_dns_api 9f1e11] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=63.5s
+[B+ after_plan 12d060] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=130.9s
+[B+ after_droplet_api 99b4d7] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=117.9s
+[B+ after_droplet 9e6632] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=90.3s
+[B+ after_dns_api bd71e4] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=60.7s
+
+B+: 20 runs, 20 crashed and recovered, median recovery 97.35s
+[C after_droplet_api 4277e0] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=82.1s
+[C after_plan 8b6a10] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=134.5s
+[C after_droplet 9577a8] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=96.7s
+[C after_dns_api 3215b0] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=71.7s
+[C after_plan c85e6f] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=150.8s
+[C after_droplet_api fd6fd8] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=96.5s
+[C after_droplet dd2bf9] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=103.8s
+[C after_dns_api 735c6d] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=95.1s
+[C after_droplet_api 034d8f] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=98.4s
+[C after_plan 7b8c92] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=155.5s
+[C after_droplet 9cf864] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=99.8s
+[C after_dns_api 9ebb36] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=86.6s
+[C after_plan b24ebf] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=138.5s
+[C after_droplet_api d57592] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=98.1s
+[C after_droplet 8993f0] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=123.5s
+[C after_dns_api 4b5da7] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=59.1s
+[C after_droplet_api 66445b] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=105.3s
+[C after_plan 769eb6] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=134.8s
+[C after_dns_api 27b3d5] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=57.6s
+[C after_droplet 405c0b] ok: droplets=1 dns=1 slack=1 llm=2 plan_changed=False recovery=120.8s
+
+C: 20 runs, 20 crashed and recovered, median recovery 99.1s
+[B-merged after_droplet_api f13067] ok: droplets=2 dns=1 slack=1 llm=3 plan_changed=True recovery=118.6s
+[B-merged after_droplet_api 38d883] ok: droplets=2 dns=1 slack=1 llm=3 plan_changed=True recovery=131.1s
+[B-merged after_droplet_api eefe09] ok: droplets=2 dns=1 slack=1 llm=3 plan_changed=True recovery=118.1s
+[B-merged after_droplet_api d38613] ok: droplets=2 dns=1 slack=1 llm=3 plan_changed=True recovery=104.7s
+[B-merged after_droplet_api 01f5fe] ok: droplets=2 dns=1 slack=1 llm=3 plan_changed=True recovery=102.5s
+[B-merged after_droplet_api 3c8f97] ok: droplets=2 dns=1 slack=1 llm=3 plan_changed=True recovery=130.7s
+[B-merged after_droplet_api 97e1c8] ok: droplets=2 dns=1 slack=1 llm=3 plan_changed=True recovery=125.8s
+[B-merged after_droplet_api 4efe5b] ok: droplets=2 dns=1 slack=1 llm=3 plan_changed=True recovery=108.8s
+[B-merged after_droplet_api 389725] ok: droplets=2 dns=1 slack=1 llm=3 plan_changed=True recovery=104.6s
+[B-merged after_droplet_api c2b701] ok: droplets=2 dns=1 slack=1 llm=3 plan_changed=True recovery=124.9s
+
+B-merged: 10 runs, 10 crashed and recovered, median recovery 118.35s
+found 0 Droplets tagged 'inflight-demo', 0 demo DNS records
+clean: nothing left
+## Results by setup
+
+| Setup | Runs | Extra Droplets | Extra DNS | Extra Slack posts | Extra LLM calls | Total tokens | Plan changed on restart | Median recovery (s) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A | 20 | 15 | 5 | 0 | 20 | 60746 | 15/20 | 110.7 |
+| B | 20 | 5 | 5 | 0 | 0 | 37309 | 0/20 | 99.7 |
+| B+ | 20 | 0 | 0 | 0 | 0 | 35933 | 0/20 | 97.3 |
+| C | 20 | 0 | 0 | 0 | 0 | 40343 | 0/20 | 99.1 |
+
+## Extra Droplets / extra DNS by crash point
+
+| Setup | after_plan | after_droplet_api | after_droplet | after_dns_api |
+| --- | --- | --- | --- | --- |
+| A | 0 / 0 (5 runs) | 5 / 0 (5 runs) | 5 / 0 (5 runs) | 5 / 5 (5 runs) |
+| B | 0 / 0 (5 runs) | 5 / 0 (5 runs) | 0 / 0 (5 runs) | 0 / 5 (5 runs) |
+| B+ | 0 / 0 (5 runs) | 0 / 0 (5 runs) | 0 / 0 (5 runs) | 0 / 0 (5 runs) |
+| C | 0 / 0 (5 runs) | 0 / 0 (5 runs) | 0 / 0 (5 runs) | 0 / 0 (5 runs) |
+
+## Decide-and-act variant
+
+10 of 10 re-plans differed. Extra Droplets: 10.
+- run f13067: plans [('s-1vcpu-2gb', 'sgp1', 8080), ('s-1vcpu-1gb', 'fra1', 8080)], created [('s-1vcpu-2gb', 'sgp1'), ('s-1vcpu-1gb', 'fra1')]
+- run 38d883: plans [('s-1vcpu-2gb', 'fra1', 8080), ('s-1vcpu-1gb', 'fra1', 8080)], created [('s-1vcpu-2gb', 'fra1'), ('s-1vcpu-1gb', 'fra1')]
+- run eefe09: plans [('s-1vcpu-2gb', 'sgp1', 8080), ('s-1vcpu-2gb', 'fra1', 8080)], created [('s-1vcpu-2gb', 'sgp1'), ('s-1vcpu-2gb', 'fra1')]
+
+## Cost if nobody noticed
+
+- A: 15 extra Droplets = $162/month = 14k INR per month, 171k INR per year
+- B: 5 extra Droplets = $36/month = 3.2k INR per month, 38k INR per year
+- B+: 0 extra Droplets = $0/month = 0.0k INR per month, 0.0k INR per year
+- C: 0 extra Droplets = $0/month = 0.0k INR per month, 0.0k INR per year
+- B-merged: 10 extra Droplets = $84/month = 7.4k INR per month, 89k INR per year
+
+## Plan divergence
+
+- anthropic-claude-sonnet-5.5, temperature default: 2 distinct plans out of 20. Top: s-1vcpu-2gb / sgp1 / 8080 (19x), s-1vcpu-2gb / fra1 / 8080 (1x)
+- anthropic-claude-sonnet-5.5, temperature 1.0: 1 distinct plans out of 20. Top: s-1vcpu-2gb / sgp1 / 8080 (20x)
+- anthropic-claude-5.5-haiku, temperature default: 4 distinct plans out of 20. Top: s-1vcpu-2gb / blr1 / 8080 (7x), s-1vcpu-2gb / blr1 / 8000 (6x), s-1vcpu-2gb / sgp1 / 8000 (4x)
+- openai-gpt-6.3-astra, temperature default: 3 distinct plans out of 20. Top: s-1vcpu-2gb / fra1 / 8080 (15x), s-1vcpu-2gb / sgp1 / 8080 (4x), s-1vcpu-1gb / fra1 / 8080 (1x)
+- deepseek-v4.1-flash, temperature default: 7 distinct plans out of 20. Top: s-1vcpu-2gb / sgp1 / 8080 (5x), s-1vcpu-1gb / sgp1 / 8080 (4x), s-1vcpu-1gb / fra1 / 8080 (3x)
+- openai-gpt-oss-120b, temperature default: 5 distinct plans out of 20. Top: s-1vcpu-2gb / sgp1 / 8080 (7x), s-2vcpu-2gb / sgp1 / 8080 (6x), s-2vcpu-2gb / sgp1 / 8000 (4x)
+

@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+checkpoints/
+results/logs/
+temporal.db*
+.DS_Store
+HANDOFF.md
+talk/
+CLAUDE.md
+ToDo.txt
+Meetup Agenda.jpeg

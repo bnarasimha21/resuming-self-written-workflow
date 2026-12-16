@@ -1,0 +1,12 @@
+[A after_slack_api afc3a2] ok: droplets=2 dns=2 slack=2 llm=4 plan_changed=True recovery=101.0s
+[A after_slack_api e6d8c3] ok: droplets=2 dns=2 slack=2 llm=4 plan_changed=True recovery=135.8s
+[A after_slack_api e8ac5e] ok: droplets=2 dns=2 slack=2 llm=4 plan_changed=True recovery=100.6s
+
+A: 3 runs, 3 crashed and recovered, median recovery 101.0s
+[C after_slack_api 8168c1] ok: droplets=1 dns=1 slack=2 llm=2 plan_changed=False recovery=31.1s
+[C after_slack_api 005b78] ok: droplets=1 dns=1 slack=2 llm=2 plan_changed=False recovery=31.1s
+[C after_slack_api 3a1e7b] ok: droplets=1 dns=1 slack=2 llm=2 plan_changed=False recovery=31.0s
+
+C: 3 runs, 3 crashed and recovered, median recovery 31.1s
+found 0 Droplets tagged 'inflight-demo', 0 demo DNS records
+clean: nothing left

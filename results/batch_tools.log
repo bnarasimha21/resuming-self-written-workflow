@@ -1,0 +1,22 @@
+[A-tools after_droplet_api 0113a3] ok: droplets=1 dns=1 slack=1 llm=6 plan_changed=False recovery=103.5s
+[A-tools after_dns_api bf6a31] ok: droplets=1 dns=1 slack=1 llm=7 plan_changed=False recovery=311.1s
+[A-tools after_droplet_api a6c23b] ok: droplets=1 dns=1 slack=1 llm=6 plan_changed=False recovery=410.2s
+[A-tools after_droplet_api 6e4728] ok: droplets=1 dns=1 slack=1 llm=7 plan_changed=False recovery=103.6s[[A-tools after_dns_api 24249e] ok: droplets=1 dns=1 slack=1 llm=8 plan_changed=False recovery=312.8s[[A-tools after_droplet_api 532036] ok: droplets=1 dns=1 slack=1 llm=7 plan_changed=False recovery=102.1[A[A-tools after_dns_api 0cfafa] ok: droplets=1 dns=1 slack=1 llm=8 plan_changed=False recovery=328.1s
+[A-tools after_droplet_api d478e2] ok: droplets=1 dns=1 slack=1 llm=6 plan_changed=False recovery=111.6[A[A-tools after_dns_api 91c3ec] ok: droplets=1 dns=1 slack=1 llm=8 plan_changed=False recovery=311.9[A[A-tools after_dns_api 4f9287] ok: droplets=1 dns=1 slack=1 llm=8 plan_changed=False recovery=311.0s
+
+A-tools: 10 runs, 10 crashed and recovered, median recovery 311.05[C[C-tools after_droplet_api a27fc0] ok: droplets=1 dns=1 slack=1 llm=5 plan_changed=False recovery=97.5s
+[C-tools after_dns_api ee267f] ok: droplets=1 dns=1 slack=1 llm=5 plan_changed=False recovery=79.4s
+[C-tools after_dns_api b12be8] ok: droplets=1 dns=1 slack=1 llm=5 plan_changed=False recovery=78.7s
+[C-tools after_droplet_api d6c9d2] ok: droplets=1 dns=1 slack=1 llm=5 plan_changed=False recovery=120.2s
+[C-tools after_droplet_api b8818b] ok: droplets=1 dns=1 slack=1 llm=5 plan_changed=False recovery=118.5s
+[C-tools after_dns_api 480066] ok: droplets=1 dns=1 slack=1 llm=5 plan_changed=False recovery=99.9s
+[C-tools after_droplet_api 00cc87] ok: droplets=1 dns=1 slack=1 llm=5 plan_changed=False recovery=99.0s
+[C-tools after_dns_api d65181] ok: droplets=1 dns=1 slack=1 llm=5 plan_changed=False recovery=63.7s[C-tools after_droplet_api 202c7e] ok: droplets=1 dns=1 slack=1 llm=5 plan_changed=False recovery=135.3s
+[C-tools after_dns_api 2232ad] ok: droplets=1 dns=1 slack=1 llm=5 plan_changed=False recovery=69.9s
+
+C-tools: 10 runs, 10 crashed and recovered, median recovery 94.1s
+found 2 Droplets tagged 'inflight-demo', 1 demo DNS records
+  droplet 630571814 pr-42-a2cff1 s-1vcpu-2gb fra1
+  droplet 630571729 pr-42-ca5844 s-2vcpu-2gb fra1
+  dns 1902027683 pr-42-ca5844.staging -> 167.172.183.106
+WARNING: 1 resources still listed

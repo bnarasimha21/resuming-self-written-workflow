@@ -1,0 +1,19 @@
+[project]
+name = "resumable-agents"
+version = "0.1.0"
+description = "One AI agent built three ways (naive, LangGraph, Temporal) and crashed on purpose against real DigitalOcean resources."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "pydo",
+    "openai",
+    "httpx",
+    "python-dotenv",
+    "langgraph",
+    "langgraph-checkpoint-sqlite",
+    "temporalio",
+]
+
+[tool.uv]
+package = false
