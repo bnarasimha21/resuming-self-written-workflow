@@ -140,10 +140,11 @@ return _brief(droplet)
 
 | Asset | Path | Status |
 | --- | --- | --- |
-| Visual explainer deck (11 slides, speaker notes) | https://claude.ai/artifact/EEHrrPFkwGAKmZgg2KTxfy | done |
+| Talk deck (24 slides, speaker notes) | https://claude.ai/artifact/ShJN7ZfP9jShx2ynC2TQze | done |
+| Visual explainer deck (earlier, 14 slides) | https://claude.ai/artifact/EEHrrPFkwGAKmZgg2KTxfy | done |
 | DigitalOcean Droplets page after a setup A crash (2 Droplets, run 4c5e20: FRA1 then SGP1) | `assets/do-droplets-setup-a.png` | done |
 | Same after setup C (1 Droplet, run 536aa6) | `assets/do-droplets-setup-c.png` | done |
 | Temporal UI timeline of a recovered workflow (plan once, create_droplet attempt 2, run 4277e0) | `assets/temporal-timeline.png`, `assets/temporal-history.png` | done |
 | Duplicate Slack posts | `assets/slack-duplicates.png` | to capture |
-| Demo clip: setup A crash and restart, then setup C | `assets/demo.mp4` | Narsi records |
+| Demo clip: setup A and setup C side by side, replayed from the real event logs of runs 4c5e20 and 536aa6 (97 s) | `assets/demo.mp4` | done |
 | Raw data | `results/runs.jsonl`, `results/results.jsonl`, `results/plan_divergence.json` | done |
