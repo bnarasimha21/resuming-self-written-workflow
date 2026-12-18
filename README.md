@@ -1,8 +1,8 @@
-# Resuming a workflow that writes itself
+# Resuming a Self-Written Workflow
 
 Durable execution usually assumes you know the steps in advance, but an AI agent decides its next step while it runs. When an agent crashes halfway and restarts, it can choose a different plan from the one that already created servers and DNS records, and it creates them again.
 
-This repo builds one agent three ways, crashes each on purpose against real DigitalOcean resources, and counts what leaks. Companion code for the talk *Resuming a Workflow That Writes Itself* at Inflight Continuum 1.0, Bengaluru, December 2026.
+This repo builds one agent four ways, crashes each on purpose against real DigitalOcean resources, and counts what leaks. Companion code for the talk *Resuming a Self-Written Workflow* at Inflight Continuum 1.0, Bengaluru, December 2026.
 
 ## The agent
 
