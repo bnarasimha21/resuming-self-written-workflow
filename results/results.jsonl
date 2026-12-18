@@ -2105,3 +2105,41 @@
 {"ts": 1797426715.591317, "setup": "C", "run_id": "536aa6", "attempt": 2, "event": "llm_call", "step": "summary", "tokens_in": 138, "tokens_out": 516}
 {"ts": 1797426715.9142148, "setup": "C", "run_id": "536aa6", "attempt": 2, "event": "slack_posted", "sent": true, "text": "[C run 536aa6, attempt 2] PR 42 staging healthy in fra1 on s-1vcpu-1gb:8080 after 67s. Smallest sufficient EU instance. pr-42-536aa6.staging.inflight.narasimha-badrinath.com"}
 {"ts": 1797426715.9334688, "setup": "C", "run_id": "536aa6", "attempt": 1, "event": "done"}
+{"ts": 1797610657.923436, "setup": "C-tools", "run_id": "b70ece", "attempt": 1, "event": "start", "workflow_id": "tool-agent-pr-42-b70ece"}
+{"ts": 1797610660.527794, "setup": "C-tools", "run_id": "b70ece", "attempt": 1, "event": "llm_call", "step": "agent_turn", "tools": ["list_resources"], "tokens_in": 690, "tokens_out": 47}
+{"ts": 1797610660.541523, "setup": "C-tools", "run_id": "b70ece", "attempt": 1, "event": "tool_call", "tool": "list_resources", "args": {}}
+{"ts": 1797610663.183585, "setup": "C-tools", "run_id": "b70ece", "attempt": 1, "event": "llm_call", "step": "agent_turn", "tools": ["create_droplet"], "tokens_in": 749, "tokens_out": 174}
+{"ts": 1797610663.20241, "setup": "C-tools", "run_id": "b70ece", "attempt": 1, "event": "tool_call", "tool": "create_droplet", "args": {"port": 8080, "region": "fra1", "size": "s-1vcpu-2gb"}}
+{"ts": 1797610668.089587, "setup": "C-tools", "run_id": "b70ece", "attempt": 1, "event": "droplet_created", "droplet_id": 631436191, "size": "s-1vcpu-2gb", "region": "fra1", "port": 8080}
+{"ts": 1797610668.090035, "setup": "C-tools", "run_id": "b70ece", "attempt": 1, "event": "crash", "point": "after_droplet_api"}
+{"ts": 1797610679.21014, "setup": "C-tools", "run_id": "b70ece", "attempt": 2, "event": "tool_call", "tool": "create_droplet", "args": {"port": 8080, "region": "fra1", "size": "s-1vcpu-2gb"}}
+{"ts": 1797610679.9738848, "setup": "C-tools", "run_id": "b70ece", "attempt": 2, "event": "droplet_reused", "droplet_id": 631436191}
+{"ts": 1797610681.529098, "setup": "C-tools", "run_id": "b70ece", "attempt": 2, "event": "llm_call", "step": "agent_turn", "tools": ["create_dns_record", "check_health"], "tokens_in": 911, "tokens_out": 187}
+{"ts": 1797610681.543881, "setup": "C-tools", "run_id": "b70ece", "attempt": 2, "event": "tool_call", "tool": "create_dns_record", "args": {"droplet_id": 631436191}}
+{"ts": 1797610694.4315, "setup": "C-tools", "run_id": "b70ece", "attempt": 2, "event": "dns_created", "record_id": 1902226747, "fqdn": "pr-42-b70ece.staging.inflight.narasimha-badrinath.com", "ip": "167.71.51.195"}
+{"ts": 1797610694.4513779, "setup": "C-tools", "run_id": "b70ece", "attempt": 2, "event": "tool_call", "tool": "check_health", "args": {"droplet_id": 631436191, "port": 8080}}
+{"ts": 1797610774.4540741, "setup": "C-tools", "run_id": "b70ece", "attempt": 2, "event": "health_ok", "ip": "167.71.51.195", "port": 8080, "waited_s": 79.5}
+{"ts": 1797610776.285259, "setup": "C-tools", "run_id": "b70ece", "attempt": 2, "event": "llm_call", "step": "agent_turn", "tools": ["notify_slack"], "tokens_in": 1109, "tokens_out": 148}
+{"ts": 1797610776.302759, "setup": "C-tools", "run_id": "b70ece", "attempt": 2, "event": "tool_call", "tool": "notify_slack", "args": {"text": "\ud83d\ude80 Staging environment for PR #42 is live\n\u2022 Droplet: pr-42-b70ece (id 631436191) \u2014 s-1vcpu-2gb, fra1\n\u2022 URL: http://pr-42-b70ece.staging.inflight.narasimha-badrinath.com (167.71.51.195:8080)\n\u2022 Health check: PASSED (HTTP 200 after ~80s)"}}
+{"ts": 1797610776.648544, "setup": "C-tools", "run_id": "b70ece", "attempt": 2, "event": "slack_posted", "sent": true, "text": "[C-tools run b70ece, attempt 2] \ud83d\ude80 Staging environment for PR #42 is live\n\u2022 Droplet: pr-42-b70ece (id 631436191) \u2014 s-1vcpu-2gb, fra1\n\u2022 URL: http://pr-42-b70ece.staging.inflight.narasimha-badrinath.com (167.71.51.195:8080)\n\u2022 Health check: PASSED (HTTP 200 after ~80s)"}
+{"ts": 1797610778.125228, "setup": "C-tools", "run_id": "b70ece", "attempt": 2, "event": "llm_call", "step": "agent_turn", "tools": [], "tokens_in": 1268, "tokens_out": 67}
+{"ts": 1797610778.152517, "setup": "C-tools", "run_id": "b70ece", "attempt": 1, "event": "done"}
+{"ts": 1797610782.3669288, "setup": "C-tools", "run_id": "115de1", "attempt": 1, "event": "start", "workflow_id": "tool-agent-pr-42-115de1"}
+{"ts": 1797610784.268636, "setup": "C-tools", "run_id": "115de1", "attempt": 1, "event": "llm_call", "step": "agent_turn", "tools": ["list_resources"], "tokens_in": 690, "tokens_out": 43}
+{"ts": 1797610784.288507, "setup": "C-tools", "run_id": "115de1", "attempt": 1, "event": "tool_call", "tool": "list_resources", "args": {}}
+{"ts": 1797610786.890723, "setup": "C-tools", "run_id": "115de1", "attempt": 1, "event": "llm_call", "step": "agent_turn", "tools": ["create_droplet"], "tokens_in": 745, "tokens_out": 154}
+{"ts": 1797610786.9076622, "setup": "C-tools", "run_id": "115de1", "attempt": 1, "event": "tool_call", "tool": "create_droplet", "args": {"port": 8080, "region": "fra1", "size": "s-1vcpu-2gb"}}
+{"ts": 1797610792.517332, "setup": "C-tools", "run_id": "115de1", "attempt": 1, "event": "droplet_created", "droplet_id": 631436702, "size": "s-1vcpu-2gb", "region": "fra1", "port": 8080}
+{"ts": 1797610793.840926, "setup": "C-tools", "run_id": "115de1", "attempt": 1, "event": "llm_call", "step": "agent_turn", "tools": ["create_dns_record", "check_health"], "tokens_in": 888, "tokens_out": 143}
+{"ts": 1797610793.853933, "setup": "C-tools", "run_id": "115de1", "attempt": 1, "event": "tool_call", "tool": "create_dns_record", "args": {"droplet_id": 631436702}}
+{"ts": 1797610828.340436, "setup": "C-tools", "run_id": "115de1", "attempt": 1, "event": "dns_created", "record_id": 1902227185, "fqdn": "pr-42-115de1.staging.inflight.narasimha-badrinath.com", "ip": "46.101.102.122"}
+{"ts": 1797610828.342089, "setup": "C-tools", "run_id": "115de1", "attempt": 1, "event": "crash", "point": "after_dns_api"}
+{"ts": 1797610833.8699899, "setup": "C-tools", "run_id": "115de1", "attempt": 2, "event": "tool_call", "tool": "create_dns_record", "args": {"droplet_id": 631436702}}
+{"ts": 1797610835.0390022, "setup": "C-tools", "run_id": "115de1", "attempt": 2, "event": "dns_reused", "fqdn": "pr-42-115de1.staging.inflight.narasimha-badrinath.com"}
+{"ts": 1797610835.059239, "setup": "C-tools", "run_id": "115de1", "attempt": 2, "event": "tool_call", "tool": "check_health", "args": {"droplet_id": 631436702, "port": 8080}}
+{"ts": 1797610883.823721, "setup": "C-tools", "run_id": "115de1", "attempt": 2, "event": "health_ok", "ip": "46.101.102.122", "port": 8080, "waited_s": 48.2}
+{"ts": 1797610885.319097, "setup": "C-tools", "run_id": "115de1", "attempt": 2, "event": "llm_call", "step": "agent_turn", "tools": ["notify_slack"], "tokens_in": 1070, "tokens_out": 140}
+{"ts": 1797610885.334343, "setup": "C-tools", "run_id": "115de1", "attempt": 2, "event": "tool_call", "tool": "notify_slack", "args": {"text": "Staging for PR #42 is live \u2705\nDroplet: pr-42-115de1 (id 631436702) \u2014 s-1vcpu-2gb, fra1, app port 8080\nURL: http://pr-42-115de1.staging.inflight.narasimha-badrinath.com (46.101.102.122)\nHealth check: HTTP 200 (48.2s)"}}
+{"ts": 1797610885.64039, "setup": "C-tools", "run_id": "115de1", "attempt": 2, "event": "slack_posted", "sent": true, "text": "[C-tools run 115de1, attempt 2] Staging for PR #42 is live \u2705\nDroplet: pr-42-115de1 (id 631436702) \u2014 s-1vcpu-2gb, fra1, app port 8080\nURL: http://pr-42-115de1.staging.inflight.narasimha-badrinath.com (46.101.102.122)\nHealth check: HTTP 200 (48.2s)"}
+{"ts": 1797610886.901519, "setup": "C-tools", "run_id": "115de1", "attempt": 2, "event": "llm_call", "step": "agent_turn", "tools": [], "tokens_in": 1225, "tokens_out": 72}
+{"ts": 1797610886.927295, "setup": "C-tools", "run_id": "115de1", "attempt": 1, "event": "done"}

@@ -28,7 +28,7 @@
 | Setup | Runs | Extra Droplets | Extra DNS | Extra Slack posts | LLM turns | Total tokens | Restart checked first | Plan changed | Median recovery (s) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A-tools | 20 | 3 | 0 | 0 | 144 | 151409 | 20/20 | 2/20 | 311.1 |
-| C-tools | 18 | 0 | 0 | 0 | 90 | 94440 | 0/18 | 0/18 | 97.1 |
+| C-tools | 20 | 0 | 0 | 0 | 100 | 104960 | 0/20 | 0/20 | 97.1 |
 - A-tools run 88c6d7 (after_droplet_api): attempt 1 ['list_resources', 'create_droplet'], restart ['list_resources', 'check_health', 'create_dns_record', 'notify_slack']
 - A-tools run 0113a3 (after_droplet_api): attempt 1 ['list_resources', 'create_droplet'], restart ['list_resources', 'create_dns_record', 'check_health', 'notify_slack']
 - C-tools run fa2729 (after_droplet_api): attempt 1 ['list_resources', 'create_droplet'], restart ['create_droplet', 'create_dns_record', 'check_health', 'notify_slack']

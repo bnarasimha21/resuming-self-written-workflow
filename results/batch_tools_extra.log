@@ -1,0 +1,4 @@
+[C-tools after_droplet_api b70ece] ok: droplets=1 dns=1 slack=1 llm=5 plan_changed=False recovery=110.1s
+[C-tools after_dns_api 115de1] ok: droplets=1 dns=1 slack=1 llm=5 plan_changed=False recovery=58.6s
+
+C-tools: 2 runs, 2 crashed and recovered, median recovery 84.35s

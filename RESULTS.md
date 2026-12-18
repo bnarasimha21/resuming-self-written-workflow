@@ -1,6 +1,6 @@
 # Results: Resuming a Self-Written Workflow
 
-Experiment run on 16 December 2026 against real DigitalOcean resources (Droplets, DNS, Slack) with DeepSeek V4.1 Flash on Gradient serverless inference. 90 crash runs for the four main setups and the decide-and-act variant, 38 runs of a tool-calling agent, and 6 runs crashing right after the Slack post (where even Temporal posted twice, 3 of 3). Every run was killed with SIGKILL at a chosen point, restarted with the same run ID, and its leftovers counted by tag. All raw data is in `results/`.
+Experiment run on 16 December 2026 (two tool-agent runs completed on 18 December) against real DigitalOcean resources (Droplets, DNS, Slack) with DeepSeek V4.1 Flash on Gradient serverless inference. 90 crash runs for the four main setups and the decide-and-act variant, 40 runs of a tool-calling agent, and 6 runs crashing right after the Slack post (where even Temporal posted twice, 3 of 3). Every run was killed with SIGKILL at a chosen point, restarted with the same run ID, and its leftovers counted by tag. All raw data is in `results/`.
 
 ## 1. Summary
 
@@ -49,7 +49,7 @@ Temporal posted twice in 3 of 3 runs: the `notify_slack` activity was in flight 
 | Setup | Runs | Extra Droplets | Extra DNS | Restart checked for existing resources first | First health check on the wrong port | LLM turns | Total tokens | Median recovery (s) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Naive loop | 20 | 3 | 0 | 20/20 | 11/20 | 144 | 151,409 | 311.1 |
-| Temporal (each turn and tool call an activity) | 18 | 0 | 0 | n/a (replays) | 0/18 | 90 | 94,440 | 97.1 |
+| Temporal (each turn and tool call an activity) | 20 | 0 | 0 | n/a (replays) | 0/20 | 100 | 104,960 | 97.1 |
 
 ## 4. By crash point
 
@@ -88,6 +88,7 @@ That is from one small agent crashing 20 times. A team running many preview envi
 - **Higher temperature did not make Sonnet more divergent** (1 distinct plan at 1.0 against 2 at the default).
 - **API quirks found on the way:** `llama3.3-70b-instruct` is listed in the Gradient model catalog but returns 404 on serverless inference; DeepSeek, a reasoning model, returned empty content at `max_tokens=400` and truncated JSON at 2000 (it needed 8000); a Slack incoming webhook pointed at a DM fails with `messages_tab_disabled` until the app's Messages tab is turned on.
 - **Harness gotchas:** `uv run` reports a SIGKILLed child as exit code 1, so the runner calls the venv Python directly to see -9; SIGKILL discards unflushed stdout, so the event log uses `os.write` plus `fsync` per line.
+- **A batch script started twice.** Its wait loop matched its own shell, so two copies of the tool-agent batch ran at once, and one copy's cleanup deleted two in-flight Temporal runs of the other. Those two were never recorded; I re-ran one at each crash point on 18 December, so both tool-agent versions have 20 runs. Lesson: run batches one after another, and never run a global cleanup while anything is in flight.
 
 ## 7. Code snippets for slides
 
