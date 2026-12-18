@@ -1,4 +1,4 @@
-# Results: resuming a workflow that writes itself
+# Results: Resuming a Self-Written Workflow
 
 Experiment run on 16 December 2026 against real DigitalOcean resources (Droplets, DNS, Slack) with DeepSeek V4.1 Flash on Gradient serverless inference. 90 crash runs for the four main setups and the decide-and-act variant, 38 runs of a tool-calling agent, and 6 runs crashing right after the Slack post (where even Temporal posted twice, 3 of 3). Every run was killed with SIGKILL at a chosen point, restarted with the same run ID, and its leftovers counted by tag. All raw data is in `results/`.
 
